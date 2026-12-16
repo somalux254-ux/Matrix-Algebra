@@ -1,0 +1,26 @@
+# Matrix_Algebra
+
+Personal folder archive.
+
+- [Matrix_Algebra/An Introduction to Modern Algebra and Matrix Theory_.pdf](Matrix_Algebra/An%20Introduction%20to%20Modern%20Algebra%20and%20Matrix%20Theory_.pdf)
+- [Matrix_Algebra/Applied Matrix Algebra in the Statistical Sciences.pdf](Matrix_Algebra/Applied%20Matrix%20Algebra%20in%20the%20Statistical%20Sciences.pdf)
+- [Matrix_Algebra/Basics of Matrix Algebra for Statistics with R_.pdf](Matrix_Algebra/Basics%20of%20Matrix%20Algebra%20for%20Statistics%20with%20R_.pdf)
+- [Matrix_Algebra/Coding the Matrix_.pdf](Matrix_Algebra/Coding%20the%20Matrix_.pdf)
+- [Matrix_Algebra/Elementary Linear Algebra_.pdf](Matrix_Algebra/Elementary%20Linear%20Algebra_.pdf)
+- [Matrix_Algebra/Fundamentals of Matrix Algebra_.pdf](Matrix_Algebra/Fundamentals%20of%20Matrix%20Algebra_.pdf)
+- [Matrix_Algebra/Groups, Matrices and Vector Spaces.pdf](Matrix_Algebra/Groups%2C%20Matrices%20and%20Vector%20Spaces.pdf)
+- [Matrix_Algebra/Hand On Matrix Algebra using R.pdf](Matrix_Algebra/Hand%20On%20Matrix%20Algebra%20using%20R.pdf)
+- [Matrix_Algebra/Introduction to Matrix Algebra_.pdf](Matrix_Algebra/Introduction%20to%20Matrix%20Algebra_.pdf)
+- [Matrix_Algebra/Linear Algebra_ Foundations to Frontiers_.pdf](Matrix_Algebra/Linear%20Algebra_%20Foundations%20to%20Frontiers_.pdf)
+- [Matrix_Algebra/MATLAB Matrix Algebra_.pdf](Matrix_Algebra/MATLAB%20Matrix%20Algebra_.pdf)
+- [Matrix_Algebra/Matrices and Society_.pdf](Matrix_Algebra/Matrices%20and%20Society_.pdf)
+- [Matrix_Algebra/Matrix Algebra for Engineers.pdf](Matrix_Algebra/Matrix%20Algebra%20for%20Engineers.pdf)
+- [Matrix_Algebra/Matrix Algebra for Linear Models.pdf](Matrix_Algebra/Matrix%20Algebra%20for%20Linear%20Models.pdf)
+- [Matrix_Algebra/Matrix Algebra from a Statistician_s Perspective_.pdf](Matrix_Algebra/Matrix%20Algebra%20from%20a%20Statistician_s%20Perspective_.pdf)
+- [Matrix_Algebra/Matrix Algebra_.pdf](Matrix_Algebra/Matrix%20Algebra_.pdf)
+- [Matrix_Algebra/Matrix Mathematics_.pdf](Matrix_Algebra/Matrix%20Mathematics_.pdf)
+- [Matrix_Algebra/Matrix Operations for Engineers and Scientists.pdf](Matrix_Algebra/Matrix%20Operations%20for%20Engineers%20and%20Scientists.pdf)
+- [Matrix_Algebra/Matrix Theory_.pdf](Matrix_Algebra/Matrix%20Theory_.pdf)
+- [Matrix_Algebra/Numerical Algebra, Matrix Theory,_.pdf](Matrix_Algebra/Numerical%20Algebra%2C%20Matrix%20Theory%2C_.pdf)
+- [Matrix_Algebra/Theory and Problems of Matrices_.pdf](Matrix_Algebra/Theory%20and%20Problems%20of%20Matrices_.pdf)
+- [Matrix_Algebra/Undergraduate Matrix Theory and Linear Algebra_.pdf](Matrix_Algebra/Undergraduate%20Matrix%20Theory%20and%20Linear%20Algebra_.pdf)
